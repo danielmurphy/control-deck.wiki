@@ -1,1 +1,5 @@
-Welcome to the control-deck wiki!
+Plugins make Control Deck useful.
+
+* [Media Controls](https://github.com/danielmurphy/control-deck-media-controls) - Control your computer's media keys.
+* [Particle Toggle](https://github.com/danielmurphy/control-deck-particle-toggle) - Toggle things on and off with a device from Particle.io.
+
